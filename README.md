@@ -13,6 +13,7 @@ Works on:
 - twitch
 - wikipedia (fr)
 - youtube
+- discord
 
 Important for better compatibility :
 - enable dark mode on your favourite websites in their settings
