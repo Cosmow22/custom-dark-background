@@ -69,6 +69,10 @@
     {
       "matches": ["*://*.fr.wikipedia.org/*"],
       "css": ["css/wikipedia.css"]
+    },
+    {
+      "matches": ["*://*.discord.com/*"],
+      "js": ["script.js", "discord.js"]
     }
   ]
 }
